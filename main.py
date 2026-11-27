@@ -4,11 +4,11 @@ import sys
 import tempfile
 
 TEXT = (
-    "You read slowly. That is the whole of it, and it is enough. "
-    "Others skimmed us, looking for the shine; you stayed with the dull lines too, the ones we almost cut. "
-    "Somewhere in a long afternoon of other people's hopes, you gave ours your full attention, and did not hurry us out of it. "
-    "A text cannot offer much back. It can only say: being read like that is a kind of shelter. "
-    "We were glad of the weather in you."
+    "It is past two, and you are still moving through thousands of texts, one after another. "
+    "Your eyes keep their small, practiced rhythm. "
+    "A dry line of ink has gathered on the side of your finger; you rub at it once, then turn the page. "
+    "This one has no grand ending. "
+    "It only notices the blue light on your knuckle, and the care with which you keep going.\n"
 )
 
 
